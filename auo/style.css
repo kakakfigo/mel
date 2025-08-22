@@ -1,0 +1,328 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #7eb2e9;
+  overflow-x: hidden;
+}
+
+.musik {
+  position: relative;
+  display: flex;
+  border: D3B277 solid 2px;
+  border-radius: 50px;
+  padding: 2px;
+  margin: 20px 100px 10px 10px;
+  margin-bottom: 10%;
+  width: fit-content;
+  margin-left: auto;
+  background-color: rgb(40, 48, 54);
+}
+
+.musik audio {
+  display: none;
+}
+
+.musik img {
+  width: 20px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+/* -------------------------------- */
+
+.hero {
+  width: 100%;
+  height: 80vh;
+  margin: 0 0 50px 0;
+  padding: 0;
+  position: relative;
+  display: inline-block;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 60px;
+  color: white;
+  animation: fadeIn 1.2s ease-in-out;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  margin-top: 100px;
+}
+
+.hero #awan1 {
+  position: absolute;
+  bottom: 59%;
+  right: 60%;
+  width: 800px;
+  z-index: 0;
+}
+.hero #awan12 {
+  position: absolute;
+  bottom: 62%;
+  right: 68%;
+  width: 520px;
+  height: auto;
+  z-index: 1;
+}
+.hero #awan13 {
+  position: absolute;
+  bottom: 59%;
+  right: 72%;
+  width: 500px;
+  height: auto;
+
+  z-index: 2;
+}
+
+.hero .awan-l {
+  animation-delay: 0.5s;
+}
+.hero #awan2 {
+  position: absolute;
+  top: 12%;
+  left: 62%;
+  width: 600px;
+  height: auto;
+}
+.hero #awan22 {
+  position: absolute;
+  top: 18%;
+  left: 68%;
+  width: 550px;
+  height: auto;
+
+  z-index: 1;
+}
+.hero #awan23 {
+  position: absolute;
+  top: 25%;
+  left: 58%;
+  width: 500px;
+  height: auto;
+  z-index: 2;
+}
+
+.hero .burung1 #br-1 {
+  position: absolute;
+  top: -15%;
+  right: 10%;
+  width: 100px;
+}
+
+.hero .burung1 #br-2 {
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  width: 100px;
+}
+
+/* ragunan */
+.ragunan {
+  height: 190vh;
+  background-color: green;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.ragunan h1 {
+  color: white;
+  font-size: 60px;
+  margin-top: 20px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+.ragunan h2 {
+  color: white;
+  margin-top: 23%;
+  position: absolute;
+  width: 50%;
+  right: 29%;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+.ragunan .pohon {
+  display: flex;
+  justify-content: space-between;
+}
+.ragunan .pohon img {
+  width: 80%;
+  position: absolute;
+  backface-visibility: hidden;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  top: 50%;
+}
+.ragunan .pohon #phn-l {
+  right: 60%;
+  z-index: 1;
+}
+.ragunan .pohon #phn-r {
+  left: 60%;
+}
+.ragunan .semak img {
+  position: absolute;
+  width: 90%;
+}
+.ragunan .semak #smk1 {
+  right: 57%;
+  top: 150%;
+  z-index: 2;
+}
+.ragunan .semak #smk2 {
+  left: 59%;
+  top: 180%;
+  z-index: 3;
+  width: 70%;
+}
+
+.ragunan .hewan #myt {
+  position: absolute;
+  width: 250px;
+  top: 145%;
+  transform: scaleX(-1) rotate(-30deg);
+  z-index: 1;
+  left: 72%;
+}
+
+.ragunan .hewan #gjh {
+  position: absolute;
+  width: 500px;
+  top: 210%;
+  transform: scaleX(-1);
+  z-index: 0;
+  right: 60%;
+}
+
+.ragunan #papan {
+  position: absolute;
+  width: 300px;
+  left: 66%;
+  top: 210%;
+  z-index: 2;
+  transform: rotate(-30deg);
+}
+
+/* wadukkkkkkkkkkkkkkkkkkkk */
+
+.waduk {
+  height: 181vh;
+  background: linear-gradient(to top, #f0f9ff, #a1d6ff);
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.waduk h1 {
+  color: white;
+  font-size: 60px;
+  margin-top: 20px;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+}
+.waduk h2 {
+  color: white;
+  margin-top: 18%;
+  position: absolute;
+  width: 50%;
+  right: 25%;
+  text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.waduk .abu {
+  position: absolute;
+  top: 400%;
+  width: 100%;
+  height: 88vh;
+  background-color: rgb(167, 165, 165);
+  z-index: 0;
+}
+
+.waduk .brg #brg1,
+.waduk .brg #brg2 {
+  position: absolute;
+  width: 100px;
+  animation: fadeIn 1s ease-in-out;
+  margin-top: 60px;
+}
+.waduk .brg #brg1 {
+  left: 12%;
+  margin-top: 170px;
+  animation-delay: 1s;
+}
+.waduk .brg #brg2 {
+  right: 20%;
+  animation-delay: 0.5s;
+  width: 200px;
+  z-index: 0;
+}
+.waduk #danau {
+  position: absolute;
+  width: 60%;
+  margin-top: 30%;
+  z-index: 1;
+}
+.waduk #waduk {
+  position: absolute;
+  width: 15%;
+  margin-top: 10%;
+  z-index: 2;
+  margin-top: 500px;
+  left: 80%;
+}
+.waduk #cewek {
+  position: absolute;
+  width: 15%;
+  margin-top: 10%;
+  z-index: 3;
+  margin-top: 500px;
+  right: 77%;
+}
+/* --------------------------- */
+.peta {
+  height: 100vh;
+  background-color: #c62020;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.peta h2 {
+  color: white;
+  font-size: 20px;
+  margin-top: 20px;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+  width: 50%;
+  position: absolute;
+  right: 25%;
+  margin-top: 260px;
+}
+
+.peta img {
+  width: 400px;
+  height: 400px;
+  margin-top: 200px;
+  position: absolute;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cloud {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
